@@ -1,0 +1,245 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV interactiu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-theme="light">
+  <header class="topbar">
+    <div class="pageTitle float">CV INTERACTIVO</div>
+
+    <div class="modeWrap float">
+      
+
+      <button class="toggleBtn" id="themeToggle" type="button" aria-label="Cambiar tema" title="Cambiar tema">
+        <div class="togglePill" aria-hidden="true">
+          <div class="pillRail">
+            <div class="iconOuter">
+              <div class="iconInner">
+                <span class="ico sun" aria-hidden="true">☀️</span>
+                <span class="ico moon" aria-hidden="true">🌙</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </button>
+    </div>
+  </header>
+
+  <input class="tab" type="radio" name="cv" id="tab-about" checked />
+  <input class="tab" type="radio" name="cv" id="tab-formacio" />
+  <input class="tab" type="radio" name="cv" id="tab-experiencia" />
+  <input class="tab" type="radio" name="cv" id="tab-conocimientos" />
+  <input class="tab" type="radio" name="cv" id="tab-reconocimientos" />
+  <input class="tab" type="radio" name="cv" id="tab-idiomas" />
+  <input class="tab" type="radio" name="cv" id="tab-contacto" />
+
+  <main class="main">
+    <div class="layout" id="layout">
+      <section class="panel float" data-index="0" data-tab="tab-about">
+        <label class="closed" for="tab-about" tabindex="0"><p class="vtxt">JUDIT VILA FÀBREGAS</p></label>
+        <div class="open" tabindex="0">
+          <h2>JUDIT VILA FÀBREGAS</h2>
+          <div class="imgbox"><img src="retrat.jpg" alt="Retrat" /></div>
+          <p class="p lead">
+            Soy una estudiante de diseño gráfico con habilidades multidisciplinarias. Me apasiona crear proyectos donde la estética y la funcionalidad se encuentran, y mi objetivo es seguir desarrollando mis capacidades creativas en entornos dinámicos.
+          </p>
+        </div>
+      </section>
+
+      <section class="panel float" data-index="1" data-tab="tab-formacio">
+        <label class="closed" for="tab-formacio" tabindex="0"><p class="vtxt">FORMACIÓN ACADÉMICA</p></label>
+        <div class="open" tabindex="0">
+          <h2>FORMACIÓN ACADÉMICA</h2>
+          <ul class="cards">
+            <li class="item">
+              <div class="it-title">Ciclo Superior Gráfica Publicitaria</div>
+              <div class="it-meta"><span class="date">Setiembre 2024 - Junio 2026</span><span class="dot">·</span><span class="place">Cic-Elisava</span></div>
+            </li>
+            <li class="item">
+              <div class="it-title">Ciclo Medio en Asistencia al Producto Gráfico Interactivo</div>
+              <div class="it-meta"><span class="date">Setiembre 2022 - Junio 2024</span><span class="dot">·</span><span class="place">Cic-Elisava</span></div>
+            </li>
+            <li class="item">
+              <div class="it-title">Study Abroad Summer: Graphic Communication Design Programme</div>
+              <div class="it-meta"><span class="date">Julio 2023</span><span class="dot">·</span><span class="place">University of Arts of London (UAL)</span></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel float" data-index="2" data-tab="tab-experiencia">
+        <label class="closed" for="tab-experiencia" tabindex="0"><p class="vtxt">EXPERIENCIA LABORAL</p></label>
+        <div class="open" tabindex="0">
+          <h2>EXPERIENCIA LABORAL</h2>
+
+          <div class="expSwitch" role="tablist" aria-label="Experiencias">
+            <button class="expBtn is-on" type="button" data-exp="exp1" role="tab" aria-selected="true">FA-RO</button>
+            <button class="expBtn" type="button" data-exp="exp2" role="tab" aria-selected="false">MARESME</button>
+            <button class="expBtn" type="button" data-exp="exp3" role="tab" aria-selected="false">SANDRA</button>
+          </div>
+
+          <div class="expPane is-on" id="exp1" role="tabpanel">
+            <article class="job">
+              <h3 class="j-title">Agencia publicitaria. FA-RO Marketing GmbH</h3>
+              <div class="j-meta">
+                <span class="tag">Beca Erasmus+</span><span class="dot">·</span>
+                <span class="place">Alemania (Múnich)</span><span class="dot">·</span>
+                <span class="tag">Práctica en inglés</span>
+              </div>
+              <a class="link" href="https://www.fa-ro.de/" target="_blank" rel="noopener">https://www.fa-ro.de/</a>
+              <div class="date">Marzo 2024 – Junio 2024</div>
+              <ul class="mini one">
+                <li>Diseño carteles</li>
+                <li>Diseño web</li>
+                <li>Diseño de una portada de libro</li>
+                <li>Investigación de imágenes para varios proyectos</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="expPane" id="exp2" role="tabpanel" hidden>
+            <article class="job">
+              <h3 class="j-title">Servicios medioambientales. Consorcio de Residuos del Maresme</h3>
+              <div class="j-meta">
+                <span class="tag">Premio Metropolis FP Lab</span><span class="dot">·</span>
+                <span class="place">España (Mataró)</span>
+              </div>
+              <a class="link" href="https://maresmecircular.cat/" target="_blank" rel="noopener">https://maresmecircular.cat/</a>
+              <div class="date">Septiembre 2025 – Noviembre 2025</div>
+              <ul class="mini one">
+                <li>Creación de una campaña publicitaria</li>
+                <li>Producción audiovisual</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="expPane" id="exp3" role="tabpanel" hidden>
+            <article class="job">
+              <h3 class="j-title">Photography Studio. Sandra Herrero Photography</h3>
+              <div class="j-meta">
+                <span class="tag">Beca Erasmus+</span><span class="dot">·</span>
+                <span class="place">Holanda (Hilversum)</span><span class="dot">·</span>
+                <span class="tag">Práctica en inglés</span>
+              </div>
+              <a class="link" href="https://sandraherrero.com/" target="_blank" rel="noopener">https://sandraherrero.com/</a>
+              <div class="date">Enero 2026 – Marzo 2026</div>
+              <ul class="mini one">
+                <li>Creación de la identidad corporativa</li>
+                <li>Diseño web</li>
+                <li>Creación de contenido para las redes sociales</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel float" data-index="3" data-tab="tab-conocimientos">
+        <label class="closed" for="tab-conocimientos" tabindex="0"><p class="vtxt">CONOCIMIENTOS Y COMPETENCIAS</p></label>
+        <div class="open" tabindex="0">
+          <h2>EXPERIENCIA LABORAL Y HABILIDADES</h2>
+          <div class="two tight">
+            <section>
+              <h3 class="s-title">Conocimientos</h3>
+              <ul class="mini one">
+                <li>Photoshop</li><li>Illustrator</li><li>Indisign</li><li>Canva</li><li>Figma</li>
+                <li>Premier Pro</li><li>Audition</li><li>After effects</li><li>Illustrator</li><li>Photoshop</li>
+                <li>Instagram</li><li>Tiktok</li><li>Youtube</li><li>Facebook</li>
+              </ul>
+            </section>
+            <section>
+              <h3 class="s-title">Habilidades</h3>
+              <ul class="mini one">
+                <li>Comunicación</li><li>Creatividad</li><li>Trabajo en equipo</li><li>Adaptabilidad</li><li>Proactividad</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel float" data-index="4" data-tab="tab-reconocimientos">
+        <label class="closed" for="tab-reconocimientos" tabindex="0"><p class="vtxt">RECONOCIMIENTOS</p></label>
+        <div class="open" tabindex="0">
+          <h2>RECONOCIMIENTOS</h2>
+          <div class="item">
+            <div class="it-title">Premio beca Metròpolis FP Lab</div>
+            <div class="it-meta"><span class="date">Junio 2025</span></div>
+            <p class="p">
+              Agencia Metropolitana de Barcelona, el Ayuntamiento de Barcelona, la Diputación de Barcelona y la Fundación BCN Formación Profesional.
+            </p>
+          </div>
+          <div class="imgbox small"><img src="entregadepremis.jpg" alt="Entrega de premis" /></div>
+        </div>
+      </section>
+
+      <section class="panel float" data-index="5" data-tab="tab-idiomas">
+        <label class="closed" for="tab-idiomas" tabindex="0"><p class="vtxt">IDIOMAS</p></label>
+        <div class="open" tabindex="0">
+          <h2>IDIOMAS</h2>
+
+          <div class="item">
+            <div class="it-title">Nivel</div>
+            <div class="stack">
+              <p class="line"><strong>Catalán</strong> <span class="lvl">Nativo</span></p>
+              <p class="line"><strong>Castellano</strong> <span class="lvl">Nativo</span></p>
+              <p class="line"><strong>Inglés</strong> <span class="lvl">C1</span></p>
+              <p class="line"><strong>Francés</strong> <span class="lvl">B1</span></p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="it-title">Formación</div>
+            <div class="stack">
+              <div class="sub">Inglés</div>
+              <div class="meta">Extracurricular activity</div>
+              <div class="date">Setiembre 2010 - Diciembre 2022</div>
+              <div class="meta">CIC Escola Idiomes</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel float" data-index="6" data-tab="tab-contacto">
+        <label class="closed" for="tab-contacto" tabindex="0"><p class="vtxt">CONTACTO</p></label>
+        <div class="open" tabindex="0">
+          <h2>CONTACTO</h2>
+          <div class="kicker">Gracias!</div>
+
+          <div class="two tight">
+            <div class="item">
+              <div class="sub">Gmail</div>
+              <div class="meta"><a class="textLink" href="mailto:juditvilafab@gmail.com">juditvilafab@gmail.com</a></div>
+
+              <div class="sub sp8">Linkedin</div>
+              <div class="meta">
+                <a class="textLink" href="https://www.linkedin.com/in/judit-vila-f%C3%A0bregas-203b49252/" target="_blank" rel="noopener">@juditvilafab</a>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="sub">Behance</div>
+              <div class="meta"><a class="textLink" href="https://www.behance.net/juditvilafa" target="_blank" rel="noopener">@juditvilafab</a></div>
+
+              <div class="sub sp8">Instagram</div>
+              <div class="meta"><a class="textLink" href="https://www.instagram.com/vilafab_design/" target="_blank" rel="noopener">@vilafab_design</a></div>
+            </div>
+          </div>
+
+          <div class="kicker bottom">No dudéis en contactarme</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
